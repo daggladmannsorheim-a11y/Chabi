@@ -28,3 +28,13 @@ const observer = new IntersectionObserver(
 
 reveals.forEach((element) => observer.observe(element));
 document.getElementById("year").textContent = new Date().getFullYear();
+
+const progressBar = document.querySelector(".reading-progress span");
+const updateProgress = () => {
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+  progressBar.style.width = `${progress}%`;
+};
+
+window.addEventListener("scroll", updateProgress, { passive: true });
+updateProgress();
