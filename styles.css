@@ -57,6 +57,12 @@ h1, h2, h3 { font-family: "Manrope", sans-serif; }
 .process-grid .step-number { margin: 0 0 12px; color: #afb5aa; font-size: 11px; }
 .process-grid h3 { margin: 0 0 10px; font-size: 21px; }
 .process-grid p:last-child { margin: 0; color: #c1c5bc; line-height: 1.65; }
+.station-letter { font-family: "Manrope", sans-serif; font-size: 25px; font-weight: 800; -webkit-text-stroke: 0; }
+.station-letter.letter-c { color: #d95f91; border-color: #d95f91; }
+.station-letter.letter-h { color: #3f8f8a; border-color: #3f8f8a; }
+.station-letter.letter-a { color: #d3a52d; border-color: #d3a52d; }
+.station-letter.letter-b { color: #d78a38; border-color: #d78a38; }
+.station-letter.letter-i { color: #b94f54; border-color: #b94f54; }
 
 .practice { display: grid; grid-template-columns: 62% 38%; align-items: stretch; gap: 60px; padding-block: 110px; }
 .practice-copy { padding-right: 40px; }
