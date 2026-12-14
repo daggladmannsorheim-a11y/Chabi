@@ -122,7 +122,9 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 
 .contact { background: #432212; color: #fff; padding-block: 90px; }
 .contact-inner { display: grid; grid-template-columns: 48% 52%; gap: 60px; align-items: end; }
-.contact h2 { margin-bottom: 0; }
+.contact-inner > div:first-child { grid-column: 1 / -1; text-align: center; max-width: 900px; width: 100%; justify-self: center; }
+.contact-details { width: 100%; grid-column: 1 / -1; max-width: 720px; justify-self: center; }
+.contact h2 { margin: 0 auto 24px; }
 .contact-details { display: grid; }
 .contact-details > p { margin: 0 0 24px; color: #f0f1ed; font-size: 21px; line-height: 1.65; }
 .contact-details a { min-height: 68px; display: grid; grid-template-columns: 110px 1fr; align-items: center; border-top: 1px solid #51564f; }
