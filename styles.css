@@ -85,7 +85,7 @@ h1, h2, h3 { font-family: "Manrope", sans-serif; }
 .reward-copy { max-width: 620px; }
 .reward-copy p:not(.kicker) { color: var(--muted); font-size: 17px; line-height: 1.75; }
 .reward-heading { display: flex; align-items: center; gap: 24px; }
-.reward-heading img { width: 120px; flex: 0 0 120px; height: auto; }
+.reward-heading img { width: 96px; flex: 0 0 96px; height: 96px; object-fit: contain; }
 
 .backward { background: #e4e7df; padding-block: 100px 110px; }
 .backward .section-header { display: block; }
