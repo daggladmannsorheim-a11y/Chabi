@@ -34,6 +34,9 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 .menu-button { display: none; }
 
 .hero { min-height: 620px; display: grid; grid-template-columns: 55% 45%; align-items: center; gap: 30px; padding-block: 70px 80px; }
+.hero-copy { text-align: center; justify-self: center; }
+.hero-copy .lede { margin-inline: auto; }
+.hero-copy .button { margin-inline: auto; }
 .eyebrow, .kicker { margin: 0 0 20px; text-transform: uppercase; letter-spacing: .16em; font-size: 12px; font-weight: 800; }
 .hero h1 { margin: 0; font-size: clamp(68px, 7vw, 104px); line-height: .88; letter-spacing: -.065em; }
 .lede { max-width: 590px; margin: 30px 0; color: #fff4d9; font-size: 24px; line-height: 1.65; }
@@ -122,9 +125,7 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 
 .contact { background: #432212; color: #fff; padding-block: 90px; }
 .contact-inner { display: grid; grid-template-columns: 48% 52%; gap: 60px; align-items: end; }
-.contact-inner > div:first-child { grid-column: 1 / -1; text-align: center; max-width: 900px; width: 100%; justify-self: center; }
-.contact-details { width: 100%; grid-column: 1 / -1; max-width: 720px; justify-self: center; }
-.contact h2 { margin: 0 auto 24px; }
+.contact h2 { margin-bottom: 0; }
 .contact-details { display: grid; }
 .contact-details > p { margin: 0 0 24px; color: #f0f1ed; font-size: 21px; line-height: 1.65; }
 .contact-details a { min-height: 68px; display: grid; grid-template-columns: 110px 1fr; align-items: center; border-top: 1px solid #51564f; }
