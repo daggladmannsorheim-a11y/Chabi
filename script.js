@@ -67,7 +67,7 @@ const translations = {
     ],
     practiceTitle: "Trinn for trinn",
     practiceTexts: [
-      "Hver stasjon har sitt eget tokenbrett. Den voksne presenterer oppgaver som eleven har god sannsynlighet for å mestre. Hjelpen reduseres gradvis etter hvert som eleven blir mer selvstendig.",
+      "Hver stasjon har sitt eget tokenbrett. Den voksne gir oppgaver som eleven har god sannsynlighet for å mestre. Hjelpen reduseres gradvis etter hvert som eleven blir mer selvstendig.",
       "Tokenet festes umiddelbart på bokstaven. Det er viktig at brikken kommer raskt nok i henhold til elevens forsterkningsvindu."
     ],
     praises: [
