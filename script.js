@@ -225,7 +225,17 @@ function setLanguage(language) {
   document.querySelector(".lede").textContent = t.lede;
   document.querySelector(".button span").textContent = t.heroButton;
   document.querySelector(".hero-image img").alt = t.heroAlt;
-  document.querySelector(".standfirst").textContent = t.summaryLead;
+  const summaryLead = document.querySelector(".standfirst");
+  const tokenWord = language === "en" ? "tokens" : "tokens";
+  const leadParts = t.summaryLead.split(tokenWord);
+  summaryLead.replaceChildren(document.createTextNode(leadParts[0]));
+  const tokenLink = document.createElement("a");
+  tokenLink.className = "token-link";
+  tokenLink.href = "https://film.oslomet.no/innforing-tegnokonomi";
+  tokenLink.target = "_blank";
+  tokenLink.rel = "noopener noreferrer";
+  tokenLink.textContent = tokenWord;
+  summaryLead.append(tokenLink, document.createTextNode(leadParts.slice(1).join(tokenWord)));
   const summaryParagraphs = document.querySelectorAll(".summary-copy > p:not(.standfirst)");
   summaryParagraphs[0].textContent = t.summaryOne;
   summaryParagraphs[1].textContent = t.summaryTwo;
