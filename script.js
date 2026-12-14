@@ -281,12 +281,7 @@ setLanguage(localStorage.getItem("chabi-language") === "en" ? "en" : "no");
 
 const contactForm = document.querySelector(".contact-form");
 contactForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const form = new FormData(contactForm);
-  const language = document.documentElement.lang;
-  const subject = encodeURIComponent(language === "en" ? "Contact about the Chabi model" : "Kontakt angående Chabi-modellen");
-  const body = encodeURIComponent(
-    `${language === "en" ? "Name" : "Navn"}: ${form.get("name")}\n${language === "en" ? "Email" : "E-post"}: ${form.get("email")}\n\n${language === "en" ? "Message" : "Melding"}:\n${form.get("message")}`
-  );
-  window.location.href = `mailto:dag.gladmann.sorheim@gmail.com?subject=${subject}&body=${body}`;
+  const submitButton = contactForm.querySelector(".form-submit");
+  submitButton.disabled = true;
+  submitButton.textContent = document.documentElement.lang === "en" ? "Sending…" : "Sender…";
 });
