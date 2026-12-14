@@ -73,6 +73,19 @@ h1, h2, h3 { font-family: "Manrope", sans-serif; }
 .practice blockquote { margin: 0; background: #e4e7df; padding: 42px; display: flex; flex-direction: column; justify-content: space-between; }
 .practice blockquote span { text-transform: uppercase; letter-spacing: .12em; font-size: 11px; font-weight: 800; }
 .practice blockquote p { max-width: 380px; margin: 40px 0 0; font-family: "Manrope"; font-size: 38px; line-height: 1.2; }
+.practice blockquote .praise-ticker { max-height: 190px; overflow: hidden; margin-top: 36px; mask-image: linear-gradient(to bottom, transparent 0, black 14%, black 86%, transparent 100%); }
+.praise-track { animation: praise-scroll 24s linear infinite; }
+.praise-track p { max-width: 380px; margin: 0 0 28px; font-family: "Manrope"; font-size: 30px; line-height: 1.18; }
+.praise-ticker:hover .praise-track,
+.praise-ticker:focus .praise-track { animation-play-state: paused; }
+@keyframes praise-scroll {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .praise-track { animation: none; }
+  .praise-ticker { max-height: none; overflow: visible; mask-image: none; }
+}
 
 .video-section { padding-block: 100px 120px; background: #ece9df; }
 .video-section .shell { width: min(1400px, calc(100% - 40px)); }
