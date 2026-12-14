@@ -101,11 +101,11 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 
 .stations { background: #432212; padding-block: 100px; }
 .station-list { border-top: 0; display: grid; grid-template-columns: 1fr; gap: 24px; }
-.station-list article { display: grid; grid-template-columns: 64px 22% 1fr; gap: 24px; align-items: start; min-height: 150px; padding: 30px; border: 0; border-radius: 18px; background: #ffcb1f; box-shadow: 0 5px 0 #fff4d9; }
+.station-list article { display: grid; grid-template-columns: 64px 1fr; gap: 12px 24px; align-items: start; min-height: 150px; padding: 30px 34px 34px; border: 0; border-radius: 18px; background: #ffcb1f; box-shadow: 0 5px 0 #fff4d9; }
 .station-list article:last-child { grid-column: auto; width: auto; }
 .station-list article > span { width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid var(--ink); border-radius: 50%; font-weight: 800; }
 .station-list h3 { margin: 4px 0 0; font-size: 32px; color: var(--ink); }
-.station-list p { grid-column: 2; max-width: 700px; margin: 7px 0 0; color: var(--ink); font-size: 21px; line-height: 1.7; }
+.station-list p { grid-column: 2; max-width: none; width: 100%; margin: 8px 0 0; color: var(--ink); font-size: 21px; line-height: 1.7; }
 
 .reward { display: block; padding-block: 110px; }
 .reward-copy { max-width: 860px; }
