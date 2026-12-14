@@ -81,7 +81,7 @@ const translations = {
     videoTitle: "Her prater jeg om metoden i en podkast med Hanne Finstad",
     videoIframeTitle: "Chabi-modellen i praksis",
     stationsTitle: "Individuelt tilpasset opplæring",
-    stationTitles: ["Lesing", "Skriving", "Regning", "Verbal atferd", "ADL og sosiale ferdigheter"],
+    stationTitles: ["Lesing", "Skriving", "Regning", "Verbal atferd", "ADL (hverdagsferdigheter) og sosiale ferdigheter"],
     stationTexts: [
       "Eleven arbeider med bokstav–lydforbindelse til flyt er oppnådd, fonembevissthet, komplekse grafemer, diftonger, høyfrekvente ord, repetert lesing, leseflyt og hva man skal gjøre mens man leser.",
       "Blyantgrep, sporing, bokstavforming, kopiering, staving, ord, setninger og skriftlig produksjon.",
@@ -89,7 +89,7 @@ const translations = {
       "Funksjonell kommunikasjon øves gjennom benevning, lydduplisering, matching, lytteratferd, manding, artikulasjon og setningsbygging.",
       "Praktiske ferdigheter som påkledning, håndvask, tannpuss, rydding, matlaging, bruk av bestikk og andre hverdagsaktiviteter."
     ],
-    stationAria: ["C - Lesing", "H - Skriving", "A - Regning", "B - Verbal atferd", "I - ADL"],
+    stationAria: ["C - Lesing", "H - Skriving", "A - Regning", "B - Verbal atferd", "I - ADL (hverdagsferdigheter)"],
     rewardTitle: "Nøkkelen åpner belønningsrommet",
     rewardAlt: "Gammel gullnøkkel i låsen på en dør",
     rewardTexts: [
@@ -163,7 +163,7 @@ const translations = {
     videoTitle: "I talk about the method in a podcast with Hanne Finstad",
     videoIframeTitle: "The Chabi model in practice",
     stationsTitle: "Individually adapted instruction",
-    stationTitles: ["Reading", "Writing", "Maths", "Verbal behaviour", "ADL and social skills"],
+    stationTitles: ["Reading", "Writing", "Maths", "Verbal behaviour", "ADL (daily living skills) and social skills"],
     stationTexts: [
       "The student works on letter–sound relationships until fluent, phoneme awareness, complex graphemes, diphthongs, high-frequency words, repeated reading, reading fluency, and what to do while reading.",
       "Pencil grip, tracing, letter formation, copying, spelling, words, sentences, and written production.",
@@ -171,7 +171,7 @@ const translations = {
       "Functional communication is practised through naming, echoic behaviour, matching, listening, requesting, articulation, and sentence building.",
       "Practical skills such as dressing, handwashing, brushing teeth, tidying, cooking, using cutlery, and other everyday activities."
     ],
-    stationAria: ["C - Reading", "H - Writing", "A - Maths", "B - Verbal behaviour", "I - ADL"],
+    stationAria: ["C - Reading", "H - Writing", "A - Maths", "B - Verbal behaviour", "I - ADL (daily living skills)"],
     rewardTitle: "The key opens the reward room",
     rewardAlt: "Antique golden key in a door lock",
     rewardTexts: [
