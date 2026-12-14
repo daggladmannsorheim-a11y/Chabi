@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-label="Gullnøkkel">
+  <defs>
+    <linearGradient id="gold" x1="70" y1="45" x2="290" y2="315" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff1a6"/>
+      <stop offset=".22" stop-color="#f3ce52"/>
+      <stop offset=".55" stop-color="#d8a51c"/>
+      <stop offset=".82" stop-color="#a7790b"/>
+      <stop offset="1" stop-color="#efc84a"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="8" dy="12" stdDeviation="8" flood-color="#5e4a16" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <g transform="rotate(-38 180 180)" filter="url(#shadow)">
+    <circle cx="124" cy="180" r="75" fill="none" stroke="url(#gold)" stroke-width="36"/>
+    <circle cx="124" cy="180" r="30" fill="#dedbd1"/>
+    <rect x="194" y="162" width="108" height="36" rx="5" fill="url(#gold)"/>
+    <rect x="272" y="198" width="30" height="42" rx="4" fill="url(#gold)"/>
+    <rect x="244" y="198" width="28" height="28" rx="4" fill="url(#gold)"/>
+  </g>
+</svg>
