@@ -65,7 +65,7 @@ const translations = {
       "Bokstaven som nå er full av tokens festes på veggen utenfor belønningsrommet. Eleven ser hva som er gjort og hva som gjenstår.",
       "Når alle fem stasjonene er gjennomført, får eleven en gullnøkkel som åpner belønningsrommet."
     ],
-    practiceTitle: "Trinn for trinn i små steg",
+    practiceTitle: "Trinn for trinn",
     practiceTexts: [
       "Hver stasjon har sitt eget tokenbrett. Den voksne presenterer oppgaver som eleven har god sannsynlighet for å mestre. Hjelpen reduseres gradvis etter hvert som eleven blir mer selvstendig.",
       "Tokenet festes umiddelbart på bokstaven. Det er viktig at brikken kommer raskt nok i henhold til elevens forsterkningsvindu."
@@ -147,7 +147,7 @@ const translations = {
       "The completed letter filled with tokens is placed on the wall outside the reward room. The student can see what is complete and what remains.",
       "After completing all five stations, the student receives a golden key that opens the reward room."
     ],
-    practiceTitle: "Step by step in small stages",
+    practiceTitle: "Step by step",
     practiceTexts: [
       "Each station has its own token board. The adult presents tasks that the student is likely to master. Support is gradually reduced as the student becomes more independent.",
       "The token is placed on the letter immediately. It is important that the token arrives quickly enough to fall within the student's reinforcement window."
