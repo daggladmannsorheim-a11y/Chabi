@@ -55,7 +55,7 @@ const translations = {
     heroButton: "Se hvordan modellen fungerer",
     heroAlt: "CHABI skrevet med store, håndlagde bokstaver i ulike farger",
     summaryLead: "Eleven arbeider seg gjennom fem stasjoner og tjener tokens underveis.",
-    summaryOne: "De typiske stasjonene er lesing, skriving, regning, verbal atferd og ADL. Når en stasjon er ferdig, henges tokenbrettet på veggen utenfor belønningsrommet.",
+    summaryOne: "De typiske stasjonene er lesing, skriving, regning, verbal atferd og ADL (hverdagsferdigheter). Når en stasjon er ferdig, henges tokenbrettet på veggen utenfor belønningsrommet.",
     summaryTwo: "Når alle fem bokstaver er ferdig utfylt, får eleven en gullnøkkel som åpner rommet og gir adgang til morsomme aktiviteter.",
     processTitle: "Nøkkelen til effektiv opplæring",
     processTitles: ["Kort tid på hver stasjon", "Token og tommel opp", "Synlig fremdrift", "Gullnøkkel"],
