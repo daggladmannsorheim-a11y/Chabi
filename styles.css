@@ -107,10 +107,8 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 .station-list h3 { margin: 4px 0 0; font-size: 32px; color: var(--ink); }
 .station-list p { grid-column: 2; max-width: 700px; margin: 7px 0 0; color: var(--ink); font-size: 21px; line-height: 1.7; }
 
-.reward { display: grid; grid-template-columns: 42% 58%; align-items: center; gap: 70px; padding-block: 110px; }
-.reward-image { height: 420px; overflow: hidden; }
-.reward-image img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.reward-copy { max-width: 620px; }
+.reward { display: block; padding-block: 110px; }
+.reward-copy { max-width: 860px; }
 .reward-copy p:not(.kicker) { color: #fff4d9; font-size: 22px; line-height: 1.75; }
 
 .backward { background: #432212; color: #fff4d9; padding-block: 100px 110px; }
