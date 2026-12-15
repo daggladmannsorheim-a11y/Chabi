@@ -115,7 +115,7 @@ const translations = {
       "",
       "C+h+a+b+i utgjør lesing, skriving, regning, verbal atferd og ADL før nøkkelen blir tilgjengelig."
     ],
-    contactTitle: "Kanskje modellen passer for dine elever? Ta kontakt for hands-on, praktisk veiledning ved din skole, eller kanskje modellen kan passe hjemme?",
+    contactTitle: "Ta kontakt hvis du lurer på noe",
     contactIntro: "Få praktisk veiledning i hvordan Chabi-modellen kan innføres og tilpasses elevgruppen din.",
     phoneLabel: "Telefon / SMS",
     emailLabel: "E-post",
@@ -197,7 +197,7 @@ const translations = {
       "",
       "C+h+a+b+i covers reading, writing, maths, verbal behaviour, and ADL before the key becomes available."
     ],
-    contactTitle: "Could the model suit your students? Get in touch for hands-on guidance at your school, or see whether it could work at home?",
+    contactTitle: "Get in touch if you have any questions",
     contactIntro: "Get practical guidance on introducing and adapting the Chabi model to your students.",
     phoneLabel: "Phone / SMS",
     emailLabel: "Email",
