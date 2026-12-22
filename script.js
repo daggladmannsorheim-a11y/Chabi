@@ -134,9 +134,9 @@ const translations = {
     navStations: "The stations",
     navBackward: "Backward chaining",
     navContact: "Contact",
-    lede: "The approach suits pupils who need short work sessions, clear expectations, structure, and many opportunities to succeed.",
+    lede: "The approach suits students who need short work sessions, clear expectations, structure, and many opportunities to succeed.",
     heroAlt: "CHABI written in large, handcrafted letters in different colours",
-    summaryLead: "The pupil moves from station to station, collecting tokens along the way.",
+    summaryLead: "The student moves from station to station, collecting tokens along the way.",
     summaryOne: "The typical stations are reading, writing, maths, verbal behaviour, and daily living skills. When a station is complete, the token board is placed on the wall outside the reward room.",
     summaryTwo: "When all five letters are completed, the student receives a golden key that opens the room and gives access to fun activities. Chabi (चाबी) means “key” in Hindi.",
     processTitles: ["Short time at each station", "Tokens and praise", "Visible progress", "Golden key"],
@@ -198,9 +198,9 @@ const translations = {
     ],
     homeTitle: "The same tasks at home",
     homeTexts: [
-      "The child should get similar tasks at home as at school. If the pupil is working on the letter sounds i and m at the station, it is wise to practise the same sounds at home, not completely different ones.",
-      "That way the repetition doubles up on exactly what the pupil is in the process of learning, instead of the home tasks pulling in a different direction and confusing the child. Small, identical tasks in both places give more opportunities to succeed at the same thing.",
-      "Keep parents updated daily by sending photos and video of what you have been working on. Then they see exactly which tasks the pupil is practising, and can do the same at home."
+      "The child should get similar tasks at home as at school. If the student is working on the letter sounds i and m at the station, it is wise to practise the same sounds at home, not completely different ones.",
+      "That way the repetition doubles up on exactly what the student is in the process of learning, instead of the home tasks pulling in a different direction and confusing the child. Small, identical tasks in both places give more opportunities to succeed at the same thing.",
+      "Keep parents updated daily by sending photos and video of what you have been working on. Then they see exactly which tasks the student is practising, and can do the same at home."
     ],
     contactTitle: "Get in touch if you have any questions",
     phoneLabel: "Phone / SMS",
