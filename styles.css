@@ -202,3 +202,17 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
   .footer p { margin: 0; }
   .footer p:nth-child(2), .footer p:last-child { text-align: left; }
 }
+
+/* Hero and reward images (existing assets) */
+.hero-image { width: min(100%, 760px); margin: 48px auto 0; overflow: hidden; border: 2px solid #ffcb1f; border-radius: 18px; background: #fff4d9; }
+.hero-image img { width: 100%; height: auto; max-height: 420px; object-fit: cover; }
+.reward-image { width: min(100%, 860px); margin: 44px 0 0; overflow: hidden; border: 2px solid #ffcb1f; border-radius: 18px; }
+.reward-image img { width: 100%; height: auto; max-height: 520px; object-fit: cover; }
+@media (max-width: 900px) {
+  /* Mobile menu: visible hamburger and readable links on the light panel */
+  .menu-button span:not(.sr-only) { background: #fff4d9; }
+  .nav-links a { color: #432212; }
+  .nav-links .language-toggle { color: #432212; border-color: #432212; }
+  .nav-links .nav-cta { color: #fff4d9; }
+  .hero-image { margin-top: 36px; }
+}
