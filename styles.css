@@ -71,7 +71,7 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 
 .practice { display: grid; grid-template-columns: 62% 38%; align-items: stretch; gap: 60px; padding-block: 110px; }
 .practice-copy { padding-right: 40px; }
-.practice-copy h2, .reward-copy h2, .contact h2 { margin: 10px 0 26px; font-size: clamp(44px, 5vw, 68px); line-height: 1.04; letter-spacing: -.045em; }
+.practice-copy h2, .reward-copy h2, .home-copy h2, .contact h2 { margin: 10px 0 26px; font-size: clamp(44px, 5vw, 68px); line-height: 1.04; letter-spacing: -.045em; }
 .practice-copy > p:not(.kicker) { color: #fff4d9; font-size: 22px; line-height: 1.75; }
 .practice blockquote { margin: 0; background: #ffcb1f; padding: 42px; border: 0; border-radius: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: none; }
 .practice blockquote span { text-transform: uppercase; letter-spacing: .12em; font-size: 11px; font-weight: 800; }
@@ -104,9 +104,9 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 .station-list h3 { margin: 4px 0 0; font-size: 32px; color: var(--ink); }
 .station-list p { grid-column: 2; max-width: none; width: 100%; margin: 8px 0 0; color: var(--ink); font-size: 21px; line-height: 1.7; }
 
-.reward { display: block; padding-block: 110px; }
-.reward-copy { max-width: 860px; }
-.reward-copy p:not(.kicker) { color: #fff4d9; font-size: 22px; line-height: 1.75; }
+.reward, .home { display: block; padding-block: 110px; }
+.reward-copy, .home-copy { max-width: 860px; }
+.reward-copy p:not(.kicker), .home-copy p:not(.kicker) { color: #fff4d9; font-size: 22px; line-height: 1.75; }
 
 .backward { background: #432212; color: #fff4d9; padding-block: 100px 110px; }
 .backward .section-header { display: block; }
@@ -183,7 +183,7 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
   .process-grid { grid-template-columns: 1fr; }
   .process-grid article { min-height: 150px; border-right: 0; border-bottom: 0; padding: 30px 34px 34px; }
   .practice { padding-block: 78px; }
-  .practice-copy h2, .reward-copy h2, .contact h2 { font-size: 42px; }
+  .practice-copy h2, .reward-copy h2, .home-copy h2, .contact h2 { font-size: 42px; }
   .practice blockquote { min-height: 260px; padding: 30px; }
   .practice blockquote p { font-size: 28px; }
   .station-list article { grid-template-columns: 52px 1fr; }

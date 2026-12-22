@@ -114,6 +114,12 @@ const translations = {
       "",
       "C+h+a+b+i utgjør lesing, skriving, regning, verbal atferd og ADL før nøkkelen blir tilgjengelig."
     ],
+    homeTitle: "Samme oppgaver hjemme",
+    homeTexts: [
+      "Barnet bør få lignende oppgaver hjemme som på skolen. Jobber eleven med bokstavlydene i og m på stasjonen, er det lurt om de samme lydene øves hjemme — ikke helt andre.",
+      "Da blir det dobbelt opp med repetisjon på akkurat det eleven er i ferd med å lære, i stedet for at hjemmeoppgavene trekker i en annen retning og forvirrer barnet. Små, like oppgaver begge steder gir flere muligheter til å lykkes med det samme.",
+      "Hold gjerne foreldrene daglig oppdatert ved å sende bilder og video av hva man har jobbet med. Da ser de nøyaktig hvilke oppgaver eleven øver på, og kan gjøre de samme hjemme."
+    ],
     contactTitle: "Ta kontakt hvis du lurer på noe",
     phoneLabel: "Telefon / SMS",
     emailLabel: "E-post",
@@ -194,6 +200,12 @@ const translations = {
       "",
       "C+h+a+b+i covers reading, writing, maths, verbal behaviour, and ADL before the key becomes available."
     ],
+    homeTitle: "The same tasks at home",
+    homeTexts: [
+      "The child should get similar tasks at home as at school. If the pupil is working on the letter sounds i and m at the station, it is wise to practise the same sounds at home — not completely different ones.",
+      "That way the repetition doubles up on exactly what the pupil is in the process of learning, instead of the home tasks pulling in a different direction and confusing the child. Small, identical tasks in both places give more opportunities to succeed at the same thing.",
+      "Keep parents updated daily by sending photos and video of what you have been working on. Then they see exactly which tasks the pupil is practising, and can do the same at home."
+    ],
     contactTitle: "Get in touch if you have any questions",
     phoneLabel: "Phone / SMS",
     emailLabel: "Email",
@@ -268,6 +280,9 @@ function setLanguage(language) {
     const text = item.querySelector("p");
     if (text) text.textContent = t.backwardTexts[index];
   });
+
+  document.querySelector(".home-copy h2").textContent = t.homeTitle;
+  document.querySelectorAll(".home-copy > p").forEach((paragraph, index) => paragraph.textContent = t.homeTexts[index]);
 
   document.querySelector(".contact h2").textContent = t.contactTitle;
   const phoneLabel = document.querySelector('.contact-details a[href^="tel"] span');
