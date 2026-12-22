@@ -85,7 +85,7 @@ const translations = {
       "Eleven arbeider med bokstav–lydforbindelse til flyt er oppnådd, fonembevissthet, komplekse grafemer, diftonger, høyfrekvente ord, repetert lesing, leseflyt og hva man skal gjøre mens man leser.",
       "Blyantgrep, sporing, bokstavforming, kopiering, staving, ord, setninger og skriftlig produksjon.",
       "Eleven arbeider mot å nå egne matematikkmål innen tallforståelse, telling, SAFMEDS (flashcards), mengder, tallfamilier og grunnferdigheter.",
-      "Funksjonell kommunikasjon øves gjennom benevning, lydduplisering, matching, lytteratferd, manding, artikulasjon og setningsbygging.",
+      "Språktrening foregår særlig systematisk og inkluderer for eksempel benevning, lydduplisering, matching, lytteratferd, manding, intraverbaler, artikulasjon og setningsbygging.",
       "Praktiske ferdigheter som påkledning, håndvask, tannpuss, rydding, matlaging, bruk av bestikk og andre hverdagsaktiviteter."
     ],
     stationAria: ["C - Lesing", "H - Skriving", "A - Regning", "B - Verbal atferd", "I - ADL (hverdagsferdigheter)"],
@@ -171,7 +171,7 @@ const translations = {
       "The student works on letter–sound relationships until fluent, phoneme awareness, complex graphemes, diphthongs, high-frequency words, repeated reading, reading fluency, and what to do while reading.",
       "Pencil grip, tracing, letter formation, copying, spelling, words, sentences, and written production.",
       "The student works toward individual maths goals in number sense, counting, SAFMEDS flashcards, quantities, number families, and basic skills.",
-      "Functional communication is practised through naming, echoic behaviour, matching, listening, requesting, articulation, and sentence building.",
+      "Language training is especially systematic and includes, for example, naming, echoics, matching, listener behaviour, manding, intraverbals, articulation and sentence building.",
       "Practical skills such as dressing, handwashing, brushing teeth, tidying, cooking, using cutlery, and other everyday activities."
     ],
     stationAria: ["C - Reading", "H - Writing", "A - Maths", "B - Verbal behaviour", "I - ADL (daily living skills)"],
