@@ -91,7 +91,7 @@ const translations = {
     ],
     stationAria: ["C - Lesing", "H - Skriving", "A - Regning", "B - Verbal atferd", "I - ADL (hverdagsferdigheter)"],
     rewardTitle: "Nøkkelen åpner belønningsrommet",
-    rewardAlt: "Gammel gullnøkkel i låsen på en dør",
+    rewardAlt: "Nøkkel i låsen på en tredør, i varmt lys",
     rewardTexts: [
       "Rommet inneholder aktiviteter og ting eleven ønsker å bruke: leker, spill, instrumenter, diskolys, VR-briller, plastelina, kinetisk sand, såpebobler eller teknologiske dupeditter. Snakk også med foreldre og andre nærpersoner om hva som bør være i et slikt rom.",
       "Eleven er i belønningsrommet så lenge som passer best for eleven, uten at hen rekker å bli lei. Varighet kan være alt fra 5 til 30 minutter. En visuell timer kan hjelpe eleven med å forberede seg på avslutning, og man kan lage et eget motivasjonssystem eller atferdsavtale i de tilfellene der eleven strever med å avslutte en attraktiv aktivitet frivillig."
@@ -172,7 +172,7 @@ const translations = {
     ],
     stationAria: ["C - Reading", "H - Writing", "A - Maths", "B - Verbal behaviour", "I - ADL (daily living skills)"],
     rewardTitle: "The key opens the reward room",
-    rewardAlt: "Antique golden key in a door lock",
+    rewardAlt: "Key in the lock of a wooden door, in warm light",
     rewardTexts: [
       "The room contains activities and items the student wants to use: toys, games, instruments, disco lights, VR goggles, play dough, kinetic sand, bubbles, or fun technology. Discuss with parents and close carers what should be in the room.",
       "The student stays in the reward room for as long as works best, without becoming bored. It can last from 5 to 30 minutes. A visual timer can help prepare for finishing, and a motivation system or behaviour agreement can help if the student struggles to leave an attractive activity voluntarily."
