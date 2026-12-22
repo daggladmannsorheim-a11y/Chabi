@@ -78,7 +78,7 @@ const translations = {
       "«Du gjorde et godt arbeid da du løste oppgaven!»",
       "«Flott, du ventet på tur før du spurte!»"
     ],
-    videoTitle: "Her prater jeg om metoden i en podkast med Hanne Finstad",
+    videoTitle: "Her kan man lære mer om metoden, i en podkast med Hanne Finstad",
     videoIframeTitle: "Chabi-modellen i praksis",
     stationsTitle: "Individuelt tilpasset opplæring",
     stationTitles: ["Lesing", "Skriving", "Regning", "Verbal atferd", "ADL (hverdagsferdigheter) og sosiale ferdigheter"],
@@ -159,7 +159,7 @@ const translations = {
       "“You did excellent work solving that task!”",
       "“Great, you waited for your turn before asking!”"
     ],
-    videoTitle: "I talk about the method in a podcast with Hanne Finstad",
+    videoTitle: "Here you can learn more about the method, in a podcast with Hanne Finstad",
     videoIframeTitle: "The Chabi model in practice",
     stationsTitle: "Individually adapted instruction",
     stationTitles: ["Reading", "Writing", "Maths", "Verbal behaviour", "ADL (daily living skills) and social skills"],
