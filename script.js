@@ -212,6 +212,241 @@ const translations = {
   }
 };
 
+/* Glossary tooltips: difficult terms are marked once (first occurrence)
+   with a dotted underline. Hovering, tapping or focusing the word shows
+   a small box with a short explanation, in the current language.
+   Marking runs after every language switch, because setLanguage
+   replaces the text content and would otherwise wipe the markings. */
+const glossary = [
+  { id: "token",
+    no: { pattern: "token", def: "En brikke eleven får umiddelbart etter å ha gjort noe vi ønsker at eleven skal gjøre oftere." },
+    en: { pattern: "token", def: "A chip the student receives immediately after doing something we want the student to do more often." } },
+  { id: "token-board",
+    no: { pattern: "tokenbrett(?:et)?", def: "Et brett der eleven samler brikker. I Chabi-modellen er hvert brett formet som en av bokstavene i CHABI." },
+    en: { pattern: "token board", def: "A board where the student collects chips. In the Chabi model, each board is shaped like one of the letters in CHABI." } },
+  { id: "reward-room",
+    no: { pattern: "belønningsrom(?:met)?", def: "Et rom fylt med leker, utstyr og aktiviteter som eleven er spesielt glad i." },
+    en: { pattern: "reward room", def: "A room filled with toys, equipment, and activities the student especially likes." } },
+  { id: "backward-chaining",
+    no: { pattern: "bakfrakjeding", def: "En opplæringsmetode der eleven lærer det siste trinnet i en oppgaverekke først, deretter de to siste, så de tre siste og så videre." },
+    en: { pattern: "backward chaining", def: "A teaching method in which the student learns the last step in a sequence of tasks first, then the last two, then the last three, and so on." } },
+  { id: "verbal-behavior",
+    no: { pattern: "verbal atferd", def: "Det vi gjør for å kommunisere med andre, enten vi snakker, skriver, bruker tegn eller peker på bilder." },
+    en: { pattern: "verbal behavior", def: "What we do to communicate with others, whether we speak, write, use signs, or point to pictures." } },
+  { id: "adl",
+    no: { pattern: "ADL", def: "Forkortelse for Activities of Daily Living. Ferdigheter vi bruker i hverdagen, som å kle på oss, pusse tennene og smøre en brødskive." },
+    en: { pattern: "ADL", def: "Short for Activities of Daily Living. Skills we use in everyday life, such as getting dressed, brushing our teeth, and buttering a slice of bread." } },
+  { id: "reinforcement-window",
+    no: { pattern: "forsterkningsvindu(?:et)?", def: "Hvor raskt en belønning må komme etter en handling for å øke sannsynligheten for at handlingen gjentas." },
+    en: { pattern: "reinforcement window", def: "How quickly a reward must follow an action to increase the likelihood that the action will be repeated." } },
+  { id: "phoneme-awareness",
+    no: { pattern: "fonembevissthet", def: "Å kunne identifisere og manipulere enkeltlydene i ord. For eksempel å vite at «mus» blir til «hus» hvis vi bytter ut m-lyden med h-lyden." },
+    en: { pattern: "phoneme awareness", def: "Being able to identify and manipulate the individual sounds in words. For example, knowing that “mouse” becomes “house” if we replace the m sound with an h sound." } },
+  { id: "safmeds",
+    no: { pattern: "SAFMEDS", def: "En øvingsmetode der eleven daglig øver med en bunke blandede øvingskort og registrerer antall riktige og feil svar i løpet av ett minutt." },
+    en: { pattern: "SAFMEDS", def: "A practice method in which the student practices daily with a shuffled deck of flashcards and records the number of correct and incorrect answers in one minute." } },
+  { id: "number-families",
+    no: { pattern: "tallfamilier", def: "Regnestykker som hører sammen. For eksempel utgjør 3 + 4 = 7, 4 + 3 = 7, 7 − 3 = 4 og 7 − 4 = 3 en tallfamilie." },
+    en: { pattern: "number families", def: "Calculations that belong together. For example, 3 + 4 = 7, 4 + 3 = 7, 7 − 3 = 4, and 7 − 4 = 3 form a number family." } },
+  { id: "manding",
+    no: { pattern: "manding", def: "Å be om noe man ønsker seg. Eleven sier «ball» fordi hen gjerne vil ha ballen." },
+    en: { pattern: "manding", def: "Asking for something you want. The student says “ball” because they want the ball." } },
+  { id: "intraverbals",
+    no: { pattern: "intraverbaler", def: "Å svare på det andre sier, uten å gjenta det de sier. Eleven svarer «ball» når læreren spør «Hva sparker vi i mål?»." },
+    en: { pattern: "intraverbals", def: "Responding to what others say without repeating what they say. The student answers “ball” when the teacher asks, “What do we kick into the goal?”" } },
+  { id: "listener-behavior",
+    no: { pattern: "lytteratferd", def: "Å reagere på det andre sier. Eleven henter ballen når læreren sier «Hent ballen»." },
+    en: { pattern: "listener behavior", def: "Responding to what others say. The student fetches the ball when the teacher says, “Fetch the ball.”" } },
+  { id: "behavior-agreement",
+    no: { pattern: "atferdsavtale", def: "En avtale mellom eleven og en voksen om hva eleven skal gjøre, og hvilken belønning eleven får når avtalen er oppfylt." },
+    en: { pattern: "behavior agreement", def: "An agreement between the student and an adult about what the student will do, and what reward the student receives when the agreement is fulfilled." } },
+  { id: "naming",
+    no: { pattern: "benevning", def: "Å sette navn på noe man ser, hører, lukter, smaker eller kjenner. Eleven ser en ball og sier «ball»." },
+    en: { pattern: "naming", def: "Naming something you see, hear, smell, taste, or feel. The student sees a ball and says “ball.”" } },
+  { id: "echoics",
+    no: { pattern: "lydduplisering", def: "Å gjenta en lyd, et ord eller en setning man nettopp har hørt. Læreren sier «ball», og eleven sier «ball»." },
+    en: { pattern: "echoics", def: "Repeating a sound, word, or sentence you have just heard. The teacher says “ball,” and the student says “ball.”" } },
+  { id: "matching",
+    no: { pattern: "matching", def: "Å finne det som er likt eller hører sammen. Eleven får et bilde av en ball og legger det ved siden av en ball." },
+    en: { pattern: "matching", def: "Finding what is the same or belongs together. The student is given a picture of a ball and places it next to a ball." } },
+  { id: "articulation",
+    no: { pattern: "artikulasjon", def: "Hvordan vi bruker blant annet tunga, leppene og kjeven til å lage språklyder." },
+    en: { pattern: "articulation", def: "How we use, among other things, the tongue, lips, and jaw to make speech sounds." } },
+  { id: "complex-graphemes",
+    no: { pattern: "komplekse grafemer", def: "To eller flere bokstaver som til sammen representerer én språklyd, som «skj» i «skjorte» og «ng» i «sang»." },
+    en: { pattern: "complex graphemes", def: "Two or more letters that together represent one speech sound, such as “sh” in “shirt” and “ng” in “song.”" } },
+  { id: "diphthongs",
+    no: { pattern: "diftonger", def: "To vokallyder som glir over i hverandre i samme stavelse, som «ei» i «stein», «au» i «sau» og «øy» i «høy»." },
+    en: { pattern: "diphthongs", def: "Two vowel sounds that glide into each other in the same syllable, such as “oy” in “boy,” “ow” in “cow,” and “ay” in “day.”" } },
+  { id: "high-frequency-words",
+    no: { pattern: "høyfrekvente ord", def: "Ord som forekommer svært ofte i skriftlig språk, som «og», «det», «er» og «jeg»." },
+    en: { pattern: "high-frequency words", def: "Words that occur very often in written language, such as “and,” “the,” “is,” and “I.”" } },
+  { id: "tracing",
+    no: { pattern: "sporing", def: "Å føre blyanten langs en bokstav eller figur som allerede er tegnet opp." },
+    en: { pattern: "tracing", def: "Moving the pencil along a letter or shape that has already been drawn." } },
+  { id: "visual-timer",
+    no: { pattern: "visuell timer", def: "En nedtellingsklokke som gjør det mulig å se hvor mye tid som gjenstår, uten å kunne klokka." },
+    en: { pattern: "visual timer", def: "A countdown clock that makes it possible to see how much time remains, without being able to tell time." } },
+  { id: "motivation-system",
+    no: { pattern: "motivasjonssystem", def: "En ordning der eleven kan gjøre seg fortjent til attraktive aktiviteter eller gjenstander ved å utføre bestemte handlinger." },
+    en: { pattern: "motivation system", def: "An arrangement in which the student can earn attractive activities or items by performing specific actions." } },
+  { id: "fluency",
+    no: { pattern: "flyt", def: "Når en ferdighet er så godt innlært at eleven kan utføre den raskt og presist, holde på over tid, beholde ferdigheten etter lengre opphold og bruke den til å lære mer sammensatte ferdigheter." },
+    en: { pattern: "fluency", def: "When a skill is so well learned that the student can perform it quickly and accurately, keep going over time, retain the skill after a long break, and use it to learn more complex skills." } }
+];
+
+const glossaryTooltip = document.createElement("div");
+glossaryTooltip.id = "glossary-tooltip";
+glossaryTooltip.className = "glossary-tooltip";
+glossaryTooltip.setAttribute("role", "tooltip");
+glossaryTooltip.hidden = true;
+document.body.appendChild(glossaryTooltip);
+
+let glossaryPinned = null;
+let glossaryCurrent = null;
+
+function positionGlossaryTooltip(target) {
+  const rect = target.getBoundingClientRect();
+  const margin = 12;
+  const width = Math.min(320, window.innerWidth - margin * 2);
+  glossaryTooltip.style.width = width + "px";
+  const left = Math.max(margin, Math.min(rect.left, window.innerWidth - width - margin));
+  glossaryTooltip.style.left = left + "px";
+  const height = glossaryTooltip.offsetHeight;
+  const below = rect.bottom + 10;
+  const top = below + height <= window.innerHeight - margin ? below : Math.max(margin, rect.top - height - 10);
+  glossaryTooltip.style.top = top + "px";
+}
+
+function showGlossaryTooltip(target) {
+  glossaryCurrent = target;
+  glossaryTooltip.textContent = target.dataset.def;
+  glossaryTooltip.hidden = false;
+  positionGlossaryTooltip(target);
+}
+
+function hideGlossaryTooltip() {
+  glossaryCurrent = null;
+  glossaryPinned = null;
+  glossaryTooltip.hidden = true;
+}
+
+function applyGlossary(language) {
+  hideGlossaryTooltip();
+  const main = document.querySelector("main");
+  if (!main) return;
+
+  /* Remove any earlier markings so re-running never double-marks. */
+  main.querySelectorAll(".gloss").forEach((span) => {
+    span.replaceWith(document.createTextNode(span.textContent));
+  });
+  main.normalize();
+
+  const remaining = glossary
+    .filter((entry) => entry.id !== "backward-chaining")
+    .map((entry) => ({
+      entry,
+      regex: new RegExp("(?<![\\p{L}\\p{N}])(" + entry[language].pattern + ")(?![\\p{L}\\p{N}])", "iu")
+    }));
+
+  const walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      const parent = node.parentElement;
+      if (!parent || parent.closest("a, button, form, script, style, iframe, .gloss, .praise-ticker")) {
+        return NodeFilter.FILTER_REJECT;
+      }
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  const textNodes = [];
+  while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+  for (const node of textNodes) {
+    let current = node;
+    while (current && remaining.length) {
+      let best = null;
+      for (const item of remaining) {
+        const match = item.regex.exec(current.nodeValue);
+        if (!match) continue;
+        const candidate = { item, index: match.index, text: match[1] };
+        if (!best || candidate.index < best.index ||
+            (candidate.index === best.index && candidate.text.length > best.text.length)) {
+          best = candidate;
+        }
+      }
+      if (!best) break;
+      const rest = current.splitText(best.index);
+      const after = rest.splitText(best.text.length);
+      const span = document.createElement("span");
+      span.className = "gloss";
+      span.tabIndex = 0;
+      span.dataset.term = best.item.entry.id;
+      span.dataset.def = best.item.entry[language].def;
+      span.setAttribute("aria-describedby", "glossary-tooltip");
+      span.textContent = rest.nodeValue;
+      rest.replaceWith(span);
+      remaining.splice(remaining.indexOf(best.item), 1);
+      current = after;
+    }
+    if (!remaining.length) break;
+  }
+
+  /* "Bakfrakjeding" / "Backward chaining" only appears in the menu.
+     Mark the menu link itself: hovering or focusing it shows the
+     explanation, clicking still navigates to the section. */
+  const backward = glossary.find((entry) => entry.id === "backward-chaining");
+  const navLink = document.querySelector('.nav-links > a[href="#innforing"]');
+  if (navLink && backward) {
+    navLink.classList.add("gloss-nav");
+    navLink.dataset.term = backward.id;
+    navLink.dataset.def = backward[language].def;
+    navLink.setAttribute("aria-describedby", "glossary-tooltip");
+  }
+}
+
+document.addEventListener("mouseover", (event) => {
+  const target = event.target.closest(".gloss, .gloss-nav");
+  if (target && target !== glossaryCurrent) showGlossaryTooltip(target);
+});
+document.addEventListener("mouseout", (event) => {
+  const target = event.target.closest(".gloss, .gloss-nav");
+  if (target && target === glossaryCurrent && !glossaryPinned &&
+      !(event.relatedTarget && target.contains(event.relatedTarget))) {
+    hideGlossaryTooltip();
+  }
+});
+document.addEventListener("focusin", (event) => {
+  const target = event.target.closest && event.target.closest(".gloss, .gloss-nav");
+  if (target) showGlossaryTooltip(target);
+});
+document.addEventListener("focusout", (event) => {
+  const target = event.target.closest && event.target.closest(".gloss, .gloss-nav");
+  if (target && target === glossaryCurrent && !glossaryPinned) hideGlossaryTooltip();
+});
+document.addEventListener("click", (event) => {
+  const target = event.target.closest(".gloss");
+  if (!target) {
+    if (glossaryPinned) hideGlossaryTooltip();
+    return;
+  }
+  if (glossaryPinned === target) {
+    hideGlossaryTooltip();
+  } else {
+    glossaryPinned = target;
+    showGlossaryTooltip(target);
+  }
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") hideGlossaryTooltip();
+});
+window.addEventListener("resize", () => {
+  if (glossaryCurrent && !glossaryTooltip.hidden) positionGlossaryTooltip(glossaryCurrent);
+});
+window.addEventListener("scroll", () => {
+  if (glossaryCurrent && !glossaryTooltip.hidden) positionGlossaryTooltip(glossaryCurrent);
+}, { passive: true });
+
 const languageToggle = document.querySelector(".language-toggle");
 
 function setLanguage(language) {
@@ -287,6 +522,7 @@ function setLanguage(language) {
   document.querySelector(".form-email-label").textContent = t.formEmail;
   document.querySelector(".form-message-label").textContent = t.formMessage;
   document.querySelector(".form-submit").textContent = t.formSubmit;
+  applyGlossary(language);
   localStorage.setItem("chabi-language", language);
 }
 
@@ -302,3 +538,4 @@ contactForm.addEventListener("submit", (event) => {
   submitButton.disabled = true;
   submitButton.textContent = document.documentElement.lang === "en" ? "Sending…" : "Sender…";
 });
+
