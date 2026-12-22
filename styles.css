@@ -219,3 +219,26 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
   .nav-links .nav-cta { color: #fff4d9; }
   .hero-image { margin-top: 36px; }
 }
+
+/* Even section spacing: one shared vertical padding for every section,
+   so the gap between sections is the same all the way down the page
+   (about half of what it was on mobile, still clearly airy).
+   The summary -> cards gap is a little tighter, since the cards
+   belong to the summary text. Internal spacing is untouched. */
+.hero { padding-block: 64px 48px; }
+.summary, .process, .practice, .video-section, .stations,
+.reward, .home, .backward, .contact { padding-block: 56px; }
+.summary { padding-bottom: 36px; }
+.process { padding-top: 36px; }
+.footer { padding-block: 36px; }
+@media (max-width: 900px) {
+  .summary-copy { margin-top: 0; }
+}
+@media (max-width: 600px) {
+  .hero { padding-block: 40px 32px; }
+  .summary, .process, .practice, .video-section, .stations,
+  .reward, .home, .backward, .contact { padding-block: 36px; }
+  .summary { padding-bottom: 24px; }
+  .process { padding-top: 24px; }
+  .footer { padding-block: 28px; }
+}
