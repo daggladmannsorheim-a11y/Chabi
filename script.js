@@ -216,8 +216,8 @@ const languageToggle = document.querySelector(".language-toggle");
 
 function setLanguage(language) {
   const t = translations[language];
-  document.documentElement.lang = language;
-  document.title = language === "en" ? "The Chabi Model" : "Chabi-modellen";
+  document.documentElement.lang = language === "en" ? "en" : "nb";
+  document.title = language === "en" ? "The Chabi Model – 1:1 teaching, autism and IEP | chabi.no" : "Chabi-modellen – 1:1-undervisning, autisme og IOP | chabi.no";
   document.querySelector(".skip-link").textContent = t.skip;
   document.querySelector(".sr-only").textContent = t.menu;
   languageToggle.textContent = language === "en" ? "NO" : "EN";
