@@ -242,3 +242,49 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
   .process { padding-top: 24px; }
   .footer { padding-block: 28px; }
 }
+
+/* Mobile width, anchor offset, praise text and even section gaps.
+   Width: the shell was capped at 680px on screens up to 900px, so on
+   wider phones/tablets in portrait the content only filled about
+   three quarters of the screen. The summary text also kept its
+   desktop grid column (column 2) after the grid collapsed to one
+   column, and section headings kept their 72% desktop column.
+   Now the shell uses the full width with an even side margin, and
+   those desktop columns are released on small screens. */
+html { scroll-padding-top: 104px; }
+body { overflow-x: clip; }
+img, iframe { max-width: 100%; }
+h1, h2, h3, p { overflow-wrap: break-word; }
+.process-grid article, .station-list article, .timeline li,
+.practice > *, .contact-inner > *, .summary-copy { min-width: 0; }
+
+/* Praise examples: the text inherited the cream body colour on the
+   yellow box, so it was practically invisible. Dark text, and no
+   extra top margin pushing the first example out of the ticker. */
+.practice blockquote { color: var(--ink); }
+.practice blockquote .praise-track p { margin: 0 0 28px; color: var(--ink); }
+.practice blockquote .praise-ticker { mask-image: linear-gradient(to bottom, transparent 0, black 8%, black 92%, transparent 100%); }
+
+/* Even gaps: section headings had a 10px top margin and the text
+   paragraphs kept the browser's default margins, which added extra
+   air before "Samme oppgaver hjemme" and especially before the
+   contact section. Headings start flush and the last paragraph in
+   a section adds nothing below itself. */
+.practice-copy h2, .reward-copy h2, .home-copy h2, .contact h2 { margin-top: 0; }
+.practice-copy > p, .reward-copy > p, .home-copy > p { margin: 0 0 18px; }
+.practice-copy > p:last-child, .reward-copy > p:last-child,
+.home-copy > p:last-child { margin-bottom: 0; }
+
+@media (max-width: 900px) {
+  html { scroll-padding-top: 92px; }
+  .shell, .video-section .shell { width: calc(100% - 40px); }
+  .header { width: 100%; }
+  .summary-copy { grid-column: auto; }
+  .section-header { display: block; }
+  .section-header h2 { grid-column: auto; }
+}
+@media (max-width: 600px) {
+  .shell, .video-section .shell { width: calc(100% - 32px); }
+  .button { gap: 16px; }
+  .button > span:first-child { white-space: normal; text-align: center; }
+}
