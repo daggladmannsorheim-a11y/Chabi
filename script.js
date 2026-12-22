@@ -52,7 +52,6 @@ const translations = {
     navContact: "Kontakt",
     author: "Av Dag Gladmann Sørheim",
     lede: "Chabi (चाबी) betyr «nøkkel» på hindi. Modellen er laget for elever som trenger korte arbeidsøkter, tydelige forventninger, struktur og mange muligheter til å lykkes.",
-    heroButton: "Se hvordan modellen fungerer",
     heroAlt: "CHABI skrevet med store, håndlagde bokstaver i ulike farger",
     summaryLead: "Eleven går fra stasjon til stasjon og samler tokens underveis.",
     summaryOne: "De typiske stasjonene er lesing, skriving, regning, verbal atferd og ADL (hverdagsferdigheter). Når en stasjon er ferdig, henges tokenbrettet på veggen utenfor belønningsrommet.",
@@ -138,7 +137,6 @@ const translations = {
     navContact: "Contact",
     author: "By Dag Gladmann Sørheim",
     lede: "Chabi (चाबी) means “key” in Hindi. The model is designed for students who need short work sessions, clear expectations, structure, and many opportunities to succeed.",
-    heroButton: "See how the model works",
     heroAlt: "CHABI written in large, handcrafted letters in different colours",
     summaryLead: "The pupil moves from station to station, collecting tokens along the way.",
     summaryOne: "The typical stations are reading, writing, maths, verbal behaviour, and daily living skills. When a station is complete, the token board is placed on the wall outside the reward room.",
@@ -233,7 +231,6 @@ function setLanguage(language) {
   document.querySelector(".hero h1").innerHTML = language === "en" ? "The Chabi<br />Model" : "Chabi-<br />modellen";
   document.querySelector(".footer p").textContent = language === "en" ? "The Chabi Model" : "Chabi-modellen";
   document.querySelector(".lede").textContent = t.lede;
-  document.querySelector(".button span").textContent = t.heroButton;
   const heroImg = document.querySelector(".hero-image img"); if (heroImg) heroImg.alt = t.heroAlt;
   const summaryLead = document.querySelector(".standfirst");
   const tokenWord = language === "en" ? "tokens" : "tokens";
