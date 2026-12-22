@@ -47,7 +47,7 @@ h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
 .summary-copy { grid-column: 2; }
 .summary-copy { max-width: 760px; }
 .summary-copy p { margin: 0 0 18px; color: #fff4d9; font-size: 22px; line-height: 1.75; }
-.summary-copy .standfirst { margin-bottom: 28px; color: #fff4d9; font-family: "Manrope"; font-size: clamp(30px, 3.5vw, 48px); line-height: 1.18; letter-spacing: -.035em; }
+.summary-copy .standfirst { margin-bottom: 28px; color: #fff4d9; font-family: Georgia, "Times New Roman", serif; font-size: clamp(30px, 3.5vw, 48px); line-height: 1.18; letter-spacing: -.035em; }
 .token-link { color: #9b5a20; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .token-link:hover { color: var(--orange); }
 
