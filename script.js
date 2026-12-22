@@ -135,9 +135,9 @@ const translations = {
     navBackward: "Backward chaining",
     navContact: "Contact",
     lede: "The approach suits students who need short work sessions, clear expectations, structure, and many opportunities to succeed.",
-    heroAlt: "CHABI written in large, handcrafted letters in different colours",
+    heroAlt: "CHABI written in large, handcrafted letters in different colors",
     summaryLead: "The student moves from station to station, collecting tokens along the way.",
-    summaryOne: "The typical stations are reading, writing, maths, verbal behaviour, and daily living skills. When a station is complete, the token board is placed on the wall outside the reward room.",
+    summaryOne: "The typical stations are reading, writing, math, verbal behavior, and daily living skills. When a station is complete, the token board is placed on the wall outside the reward room.",
     summaryTwo: "When all five letters are completed, the student receives a golden key that opens the room and gives access to fun activities. Chabi (चाबी) means “key” in Hindi.",
     processTitles: ["Short time at each station", "Tokens and praise", "Visible progress", "Golden key"],
     processTexts: [
@@ -152,7 +152,7 @@ const translations = {
       "The token is placed on the letter immediately. It is important that the token arrives quickly enough to fall within the student's reinforcement window."
     ],
     praises: [
-      "“Great, you started straight away!”",
+      "“Great, you started right away!”",
       "“Excellent, you held the pencil correctly!”",
       "“Amazing, you answered independently this time!”",
       "“Very good, you tidied up after yourself!”",
@@ -162,20 +162,20 @@ const translations = {
     videoTitle: "Here you can hear more about the method, in a podcast with Hanne Finstad",
     videoIframeTitle: "The Chabi model in practice",
     stationsTitle: "Individually adapted instruction",
-    stationTitles: ["Reading", "Writing", "Maths", "Verbal behaviour", "ADL (daily living skills) and social skills"],
+    stationTitles: ["Reading", "Writing", "Math", "Verbal behavior", "ADL (daily living skills) and social skills"],
     stationTexts: [
       "The student works on letter–sound relationships until fluent, phoneme awareness, complex graphemes, diphthongs, high-frequency words, repeated reading, reading fluency, and what to do while reading.",
       "Pencil grip, tracing, letter formation, copying, spelling, words, sentences, and written production.",
-      "The student works toward individual maths goals in number sense, counting, SAFMEDS flashcards, quantities, number families, and basic skills.",
-      "Language training is especially systematic and includes, for example, naming, echoics, matching, listener behaviour, manding, intraverbals, articulation and sentence building.",
+      "The student works toward individual math goals in number sense, counting, SAFMEDS flashcards, quantities, number families, and basic skills.",
+      "Language training is especially systematic and includes, for example, naming, echoics, matching, listener behavior, manding, intraverbals, articulation and sentence building.",
       "Practical skills such as dressing, handwashing, brushing teeth, tidying, cooking, using cutlery, and other everyday activities."
     ],
-    stationAria: ["C - Reading", "H - Writing", "A - Maths", "B - Verbal behaviour", "I - ADL (daily living skills)"],
+    stationAria: ["C - Reading", "H - Writing", "A - Math", "B - Verbal behavior", "I - ADL (daily living skills)"],
     rewardTitle: "The key opens the reward room",
     rewardAlt: "Key in the lock of a wooden door, in warm light",
     rewardTexts: [
-      "The room contains activities and items the student wants to use: toys, games, instruments, disco lights, VR goggles, play dough, kinetic sand, bubbles, or fun technology. Discuss with parents and close carers what should be in the room.",
-      "The student stays in the reward room for as long as works best, without becoming bored. It can last from 5 to 30 minutes. A visual timer can help prepare for finishing, and a motivation system or behaviour agreement can help if the student struggles to leave an attractive activity voluntarily."
+      "The room contains activities and items the student wants to use: toys, games, instruments, disco lights, VR goggles, play dough, kinetic sand, bubbles, or fun technology. Discuss with parents and close caregivers what should be in the room.",
+      "The student stays in the reward room for as long as works best, without becoming bored. It can last from 5 to 30 minutes. A visual timer can help prepare for finishing, and a motivation system or behavior agreement can help if the student struggles to leave an attractive activity voluntarily."
     ],
     backwardTitle: "The model is introduced step by step, starting with the last station",
     backwardTitles: [
@@ -194,13 +194,13 @@ const translations = {
       "",
       "",
       "",
-      "C+h+a+b+i covers reading, writing, maths, verbal behaviour, and ADL before the key becomes available."
+      "C+h+a+b+i covers reading, writing, math, verbal behavior, and ADL before the key becomes available."
     ],
     homeTitle: "The same tasks at home",
     homeTexts: [
-      "The child should get similar tasks at home as at school. If the student is working on the letter sounds i and m at the station, it is wise to practise the same sounds at home, not completely different ones.",
+      "The child should get similar tasks at home as at school. If the student is working on the letter sounds i and m at the station, it is wise to practice the same sounds at home, not completely different ones.",
       "That way the repetition doubles up on exactly what the student is in the process of learning, instead of the home tasks pulling in a different direction and confusing the child. Small, identical tasks in both places give more opportunities to succeed at the same thing.",
-      "Keep parents updated daily by sending photos and video of what you have been working on. Then they see exactly which tasks the student is practising, and can do the same at home."
+      "Keep parents updated daily by sending photos and video of what you have been working on. Then they see exactly which tasks the student is practicing, and can do the same at home."
     ],
     contactTitle: "Get in touch if you have any questions",
     phoneLabel: "Phone / SMS",
