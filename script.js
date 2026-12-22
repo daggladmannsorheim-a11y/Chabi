@@ -116,7 +116,6 @@ const translations = {
       "C+h+a+b+i utgjør lesing, skriving, regning, verbal atferd og ADL før nøkkelen blir tilgjengelig."
     ],
     contactTitle: "Ta kontakt hvis du lurer på noe",
-    contactIntro: "Få praktisk veiledning i hvordan Chabi-modellen kan innføres og tilpasses elevgruppen din.",
     phoneLabel: "Telefon / SMS",
     emailLabel: "E-post",
     formName: "Navn",
@@ -198,7 +197,6 @@ const translations = {
       "C+h+a+b+i covers reading, writing, maths, verbal behaviour, and ADL before the key becomes available."
     ],
     contactTitle: "Get in touch if you have any questions",
-    contactIntro: "Get practical guidance on introducing and adapting the Chabi model to your students.",
     phoneLabel: "Phone / SMS",
     emailLabel: "Email",
     formName: "Name",
@@ -275,7 +273,6 @@ function setLanguage(language) {
   });
 
   document.querySelector(".contact h2").textContent = t.contactTitle;
-  document.querySelector(".contact-intro").textContent = t.contactIntro;
   const phoneLabel = document.querySelector('.contact-details a[href^="tel"] span');
   if (phoneLabel) phoneLabel.textContent = t.phoneLabel;
   document.querySelector('.contact-details a[href^="mailto"] span').textContent = t.emailLabel;
