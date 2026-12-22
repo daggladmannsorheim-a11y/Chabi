@@ -57,7 +57,6 @@ const translations = {
     summaryLead: "Eleven arbeider seg gjennom fem stasjoner og tjener tokens underveis.",
     summaryOne: "De typiske stasjonene er lesing, skriving, regning, verbal atferd og ADL (hverdagsferdigheter). Når en stasjon er ferdig, henges tokenbrettet på veggen utenfor belønningsrommet.",
     summaryTwo: "Når alle fem bokstaver er ferdig utfylt, får eleven en gullnøkkel som åpner rommet og gir adgang til morsomme aktiviteter.",
-    processTitle: "Nøkkelen til effektiv opplæring",
     processTitles: ["Kort tid på hver stasjon", "Token og tommel opp", "Synlig fremdrift", "Gullnøkkel"],
     processTexts: [
       "Eleven arbeider på en stasjon om gangen med oppgaver med høy suksessrate som bygger på forrige økt.",
@@ -138,7 +137,6 @@ const translations = {
     summaryLead: "The student works through five stations and earns tokens along the way.",
     summaryOne: "The typical stations are reading, writing, maths, verbal behaviour, and daily living skills. When a station is complete, the token board is placed on the wall outside the reward room.",
     summaryTwo: "When all five letters are completed, the student receives a golden key that opens the room and gives access to fun activities.",
-    processTitle: "The key to effective instruction",
     processTitles: ["Short time at each station", "Tokens and praise", "Visible progress", "Golden key"],
     processTexts: [
       "The student works at one station at a time on tasks with a high success rate that build on the previous session.",
@@ -240,7 +238,6 @@ function setLanguage(language) {
   summaryParagraphs[0].textContent = t.summaryOne;
   summaryParagraphs[1].textContent = t.summaryTwo;
 
-  document.querySelector(".process .section-header h2").textContent = t.processTitle;
   document.querySelectorAll(".process-grid article").forEach((article, index) => {
     article.querySelector("h3").textContent = t.processTitles[index];
     article.querySelector("p").textContent = t.processTexts[index];
