@@ -222,9 +222,11 @@ function setLanguage(language) {
   const navLinks = document.querySelectorAll(".nav-links > a");
   [t.navHow, t.navStations, t.navBackward, t.navContact].forEach((text, index) => navLinks[index].textContent = text);
   document.querySelector(".eyebrow").textContent = t.author;
+  document.querySelector(".hero h1").innerHTML = language === "en" ? "The Chabi<br />Model" : "Chabi-<br />modellen";
+  document.querySelector(".footer p").textContent = language === "en" ? "The Chabi Model" : "Chabi-modellen";
   document.querySelector(".lede").textContent = t.lede;
   document.querySelector(".button span").textContent = t.heroButton;
-  document.querySelector(".hero-image img").alt = t.heroAlt;
+  const heroImg = document.querySelector(".hero-image img"); if (heroImg) heroImg.alt = t.heroAlt;
   const summaryLead = document.querySelector(".standfirst");
   const tokenWord = language === "en" ? "tokens" : "tokens";
   const leadParts = t.summaryLead.split(tokenWord);
@@ -262,7 +264,7 @@ function setLanguage(language) {
   });
 
   document.querySelector(".reward-copy h2").textContent = t.rewardTitle;
-  document.querySelector(".reward-image img").alt = t.rewardAlt;
+  const rewardImg = document.querySelector(".reward-image img"); if (rewardImg) rewardImg.alt = t.rewardAlt;
   document.querySelectorAll(".reward-copy > p").forEach((paragraph, index) => paragraph.textContent = t.rewardTexts[index]);
 
   document.querySelector(".backward .section-header h2").textContent = t.backwardTitle;
@@ -274,7 +276,8 @@ function setLanguage(language) {
 
   document.querySelector(".contact h2").textContent = t.contactTitle;
   document.querySelector(".contact-intro").textContent = t.contactIntro;
-  document.querySelector('.contact-details a[href^="tel"] span').textContent = t.phoneLabel;
+  const phoneLabel = document.querySelector('.contact-details a[href^="tel"] span');
+  if (phoneLabel) phoneLabel.textContent = t.phoneLabel;
   document.querySelector('.contact-details a[href^="mailto"] span').textContent = t.emailLabel;
   document.querySelector(".form-name-label").textContent = t.formName;
   document.querySelector(".form-email-label").textContent = t.formEmail;
