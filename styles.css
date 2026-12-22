@@ -288,3 +288,84 @@ h1, h2, h3, p { overflow-wrap: break-word; }
   .button { gap: 16px; }
   .button > span:first-child { white-space: normal; text-align: center; }
 }
+
+/* --- Mobile width root cause, found by measuring at 390px ---
+   In Norwegian the page was 425px wide, in English exactly 390px.
+   The extra 35px came from the ADL station box: the long word
+   "hverdagsferdigheter" in its heading could not shrink the grid
+   column, because overflow-wrap: break-word does not reduce an
+   element's min-content size. The grid track therefore grew past
+   the screen, the whole page became wider than the phone, and the
+   browser zoomed out, leaving the empty brown column on the right
+   and the header line stopping short. English has no such long
+   word, so it filled the width. Fixes: grid columns that may
+   shrink below their content (minmax(0, 1fr)), overflow-wrap:
+   anywhere (which does reduce min-content), hyphenation for long
+   Norwegian words, and no horizontal overflow on html or body. */
+html, body { overflow-x: clip; max-width: 100%; }
+h1, h2, h3, p, a, strong, span { overflow-wrap: anywhere; }
+h2, h3 { hyphens: auto; }
+.button > span:first-child { white-space: normal; }
+.summary { grid-template-columns: minmax(0, 25%) minmax(0, 75%); }
+.section-header { grid-template-columns: minmax(0, 28%) minmax(0, 72%); }
+.practice { grid-template-columns: minmax(0, 62%) minmax(0, 38%); }
+.contact-inner { grid-template-columns: minmax(0, 48%) minmax(0, 52%); }
+.process-grid, .station-list { grid-template-columns: minmax(0, 1fr); }
+.station-list article { grid-template-columns: 64px minmax(0, 1fr); }
+.station-list article > *, .process-grid article > *,
+.timeline li > *, .contact-inner > *, .practice > * { min-width: 0; }
+.contact-details a { grid-template-columns: 110px minmax(0, 1fr); }
+@media (max-width: 900px) {
+  .summary, .practice, .contact-inner { grid-template-columns: minmax(0, 1fr); }
+  .station-list article { grid-template-columns: 54px minmax(0, 1fr); }
+  .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .station-list article { grid-template-columns: 52px minmax(0, 1fr); }
+  .timeline { grid-template-columns: minmax(0, 1fr); }
+  .contact-details a { grid-template-columns: 82px minmax(0, 1fr); }
+}
+
+/* Language toggle: in the open mobile menu (a grid) it stretched to
+   the full menu width, and after a tap the sticky :hover state gave
+   it a dark brown background while the mobile rule kept the text
+   dark brown too, so "EN"/"NO" vanished on a brown pole. Keep it
+   pill-sized, and make hover/focus text cream on brown. */
+.language-toggle { justify-self: start; width: auto; padding-inline: 16px; }
+.language-toggle:hover, .language-toggle:focus-visible,
+.language-toggle:active { background: #432212; color: #fff4d9; }
+
+/* Praise box: state background and text colour explicitly together
+   (yellow box, dark brown text, like the other yellow boxes) and
+   drop the fade mask on the ticker, which could hide the text. */
+.practice blockquote { background: #ffcb1f; color: #432212; border: 0; }
+.practice blockquote .praise-ticker {
+  mask-image: none;
+  -webkit-mask-image: none;
+  opacity: 1;
+}
+.practice blockquote .praise-track,
+.practice blockquote .praise-track p { color: #432212; opacity: 1; }
+
+/* Anchor landing: use scroll-margin on the target sections instead
+   of scroll-padding on html (the two add up in some browsers).
+   Header is 88px on desktop, 76px on mobile; the margin leaves a
+   clear gap below it, so headings are not hidden behind it. */
+html { scroll-padding-top: 0; }
+main[id], section[id] { scroll-margin-top: 104px; }
+@media (max-width: 900px) {
+  main[id], section[id] { scroll-margin-top: 92px; }
+}
+
+/* Same body text size in every text section. */
+.practice-copy > p, .reward-copy > p, .home-copy > p {
+  font-size: 22px;
+  line-height: 1.75;
+}
+@media (max-width: 600px) {
+  /* Slightly tighter station boxes on phones so long Norwegian
+     headings hyphenate at the compound boundary instead of
+     mid-syllable, without shrinking the text much. */
+  .station-list article { padding: 26px 24px 28px; gap: 12px 16px; }
+  .station-list h3, .process-grid h3 { font-size: 29px; }
+}

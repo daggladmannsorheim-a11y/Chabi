@@ -80,7 +80,7 @@ const translations = {
     videoTitle: "Her kan man høre mer om metoden, i en podkast med Hanne Finstad",
     videoIframeTitle: "Chabi-modellen i praksis",
     stationsTitle: "Individuelt tilpasset opplæring",
-    stationTitles: ["Lesing", "Skriving", "Regning", "Verbal atferd", "ADL (hverdagsferdigheter) og sosiale ferdigheter"],
+    stationTitles: ["Lesing", "Skriving", "Regning", "Verbal atferd", "ADL (hverdags­ferdigheter) og sosiale ferdigheter"],
     stationTexts: [
       "Eleven arbeider med bokstav–lydforbindelse til flyt er oppnådd, fonembevissthet, komplekse grafemer, diftonger, høyfrekvente ord, repetert lesing, leseflyt og hva man skal gjøre mens man leser.",
       "Blyantgrep, sporing, bokstavforming, kopiering, staving, ord, setninger og skriftlig produksjon.",
