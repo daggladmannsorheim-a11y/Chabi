@@ -220,8 +220,9 @@ function setLanguage(language) {
   document.title = language === "en" ? "The Chabi Model – 1:1 teaching, autism and IEP | chabi.no" : "Chabi-modellen – 1:1-undervisning, autisme og IOP | chabi.no";
   document.querySelector(".skip-link").textContent = t.skip;
   document.querySelector(".sr-only").textContent = t.menu;
-  languageToggle.textContent = language === "en" ? "NO" : "EN";
+  languageToggle.querySelector(".language-code").textContent = language === "en" ? "NO" : "EN";
   languageToggle.setAttribute("aria-label", t.languageAria);
+  languageToggle.setAttribute("title", t.languageAria);
 
   const navLinks = document.querySelectorAll(".nav-links > a");
   [t.navHow, t.navStations, t.navBackward, t.navContact].forEach((text, index) => navLinks[index].textContent = text);

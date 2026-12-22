@@ -331,7 +331,11 @@ h2, h3 { hyphens: auto; }
    it a dark brown background while the mobile rule kept the text
    dark brown too, so "EN"/"NO" vanished on a brown pole. Keep it
    pill-sized, and make hover/focus text cream on brown. */
-.language-toggle { justify-self: start; width: auto; padding-inline: 16px; }
+.language-toggle { justify-self: start; width: auto; padding-inline: 12px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; }
+.language-toggle .flag { display: block; width: 20px; height: 14px; flex: 0 0 auto; border-radius: 3px; box-shadow: 0 0 0 1px rgb(67 34 18 / .25); }
+.language-toggle .flag-no { display: none; }
+html[lang="en"] .language-toggle .flag-uk { display: none; }
+html[lang="en"] .language-toggle .flag-no { display: block; }
 .language-toggle:hover, .language-toggle:focus-visible,
 .language-toggle:active { background: #432212; color: #fff4d9; }
 
