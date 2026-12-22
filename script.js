@@ -50,7 +50,6 @@ const translations = {
     navStations: "Stasjonene",
     navBackward: "Bakfrakjeding",
     navContact: "Kontakt",
-    author: "Av Dag Gladmann Sørheim",
     lede: "Chabi (चाबी) betyr «nøkkel» på hindi. Modellen er laget for elever som trenger korte arbeidsøkter, tydelige forventninger, struktur og mange muligheter til å lykkes.",
     heroAlt: "CHABI skrevet med store, håndlagde bokstaver i ulike farger",
     summaryLead: "Eleven går fra stasjon til stasjon og samler tokens underveis.",
@@ -135,7 +134,6 @@ const translations = {
     navStations: "The stations",
     navBackward: "Backward chaining",
     navContact: "Contact",
-    author: "By Dag Gladmann Sørheim",
     lede: "Chabi (चाबी) means “key” in Hindi. The model is designed for students who need short work sessions, clear expectations, structure, and many opportunities to succeed.",
     heroAlt: "CHABI written in large, handcrafted letters in different colours",
     summaryLead: "The pupil moves from station to station, collecting tokens along the way.",
@@ -227,7 +225,6 @@ function setLanguage(language) {
 
   const navLinks = document.querySelectorAll(".nav-links > a");
   [t.navHow, t.navStations, t.navBackward, t.navContact].forEach((text, index) => navLinks[index].textContent = text);
-  document.querySelector(".eyebrow").textContent = t.author;
   document.querySelector(".hero h1").innerHTML = language === "en" ? "The Chabi<br />Model" : "Chabi-<br />modellen";
   document.querySelector(".footer p").textContent = language === "en" ? "The Chabi Model" : "Chabi-modellen";
   document.querySelector(".lede").textContent = t.lede;
